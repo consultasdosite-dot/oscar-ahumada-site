@@ -463,12 +463,17 @@ export default function SeuNomePage() {
               <p className="mt-3 font-serif text-2xl leading-snug text-white sm:text-3xl">Revela muito mais <span className="text-[#e8bb64]">do que você imagina</span></p>
               <p className="mt-5 text-base leading-7 text-[#e6e9f1]">A numerologia revela talentos, desafios e caminhos de autoconhecimento. Descubra o que a energia do seu nome pode revelar.</p>
             </div>
-            <div className="relative z-10 order-1 mx-auto flex h-[330px] w-full max-w-[480px] items-end justify-center overflow-hidden md:order-2 md:h-full md:min-h-[530px]">
-              <div aria-hidden="true" className="absolute right-[5%] top-[8%] h-64 w-64 rounded-full border border-[#e8bb64]/30 shadow-[0_0_70px_rgba(230,172,65,.24)] md:h-80 md:w-80" />
-              <span aria-hidden="true" className="absolute right-[12%] top-[10%] font-serif text-7xl text-[#e8bb64]/40">9</span>
-              <span aria-hidden="true" className="absolute left-[8%] top-[18%] font-serif text-6xl text-[#e8bb64]/40">3</span>
-              <span aria-hidden="true" className="absolute right-[9%] bottom-[20%] font-serif text-6xl text-[#e8bb64]/40">7</span>
-              <Image src="/oscar-seunome.png" alt="Oscar Ahumada, Numerólogo das Estrelas" width={1920} height={3409} priority sizes="(max-width: 768px) 100vw, 50vw" className="relative z-10 h-full w-auto max-w-none object-contain object-bottom" />
+            <div className="relative z-10 order-1 flex min-h-[330px] items-center justify-center px-6 py-8 md:order-2 md:min-h-[530px] md:px-8">
+              <div className="relative aspect-square w-full max-w-[340px] overflow-hidden rounded-full border-[5px] border-[#e8bb64] bg-[#152b45] shadow-[0_0_55px_rgba(230,172,65,.22)] sm:max-w-[390px]">
+                <Image
+                  src="/images/oscar-seunome-circular.jpg"
+                  alt="Oscar Ahumada, Numerólogo das Estrelas"
+                  fill
+                  priority
+                  sizes="(max-width: 768px) 85vw, 390px"
+                  className="object-cover object-[center_34%]"
+                />
+              </div>
             </div>
           </div>
           <div className="relative border-t border-[#e8d5b4] bg-[#fffaf0] px-5 py-8 text-center sm:px-10">
