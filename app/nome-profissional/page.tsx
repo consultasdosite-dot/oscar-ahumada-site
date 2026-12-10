@@ -592,45 +592,27 @@ https://www.oscarahumada.com.br/nomeprofissional`;
 
             <div className="mt-6 rounded-[24px] bg-[#3b071d] p-5 text-center text-white sm:p-7">
               <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#f4d58d]">
-                Mapa completo + consulta online com Oscar Ahumada
+                Mapa Numerológico Pessoal Completo em PDF + Previsões Mensais de 2027
               </p>
               <p className="mt-4 text-sm font-semibold uppercase tracking-[0.08em] text-blue-100">
                 Condição especial de hoje
               </p>
               <p className="mt-1 text-4xl font-extrabold text-[#f4d58d]">
-                10x de R$ 39,50
+                R$ 800,00
+              </p>
+              <p className="mt-2 text-lg font-semibold text-[#f4d58d]">
+                Ou 10 vezes de R$ 80,00 sem juros
               </p>
               <p className="mx-auto mt-3 max-w-md text-sm leading-6 text-blue-100">
-                Mapa Numerológico completo em texto + consulta online individual
-                com Oscar Ahumada.
+                Receba seu Mapa Numerológico Pessoal Completo em PDF e as previsões mensais de 2027, com dicas para cada mês. Esta oferta não inclui consulta individual.
               </p>
               <a
-                href="https://pay.infinitepay.io/oscar_jose_ahumada_/Ri1B-53jhlvwjW4-395,00"
+                href="https://pay.infinitepay.io/oscar_jose_ahumada_/Ri1B-YXW5iVOpt7-800,00"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="mt-5 block w-full rounded-full bg-[#e7bd68] px-6 py-4 text-sm font-extrabold uppercase tracking-[0.04em] text-[#3b071d] transition hover:-translate-y-1 hover:bg-[#f3d58f]"
               >
-                Quero meu mapa + consulta
-              </a>
-            </div>
-
-            <div className="mt-4 rounded-[22px] border border-[#e2cfad] bg-[#fff9f1] p-5 text-center">
-              <p className="text-xs font-bold uppercase tracking-[0.14em] text-[#a87523]">
-                Prefere sem consulta?
-              </p>
-              <p className="mt-2 text-xl font-bold text-[#3b071d]">
-                Mapa Numerológico Completo em Texto
-              </p>
-              <p className="mt-2 text-3xl font-extrabold text-[#a87523]">
-                10x de R$ 17,00
-              </p>
-              <a
-                href="https://pay.infinitepay.io/oscar_jose_ahumada_/Ri1B-GNIINzUFVO-170,00"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="mt-4 block w-full rounded-full border-2 border-[#3b071d] px-6 py-3.5 text-sm font-bold uppercase tracking-[0.04em] text-[#3b071d] transition hover:bg-[#3b071d] hover:text-white"
-              >
-                Quero somente o mapa
+                Quero meu mapa completo + previsões de 2027
               </a>
             </div>
 

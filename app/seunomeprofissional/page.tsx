@@ -385,7 +385,7 @@ const interpretacoes: Record<number, InterpretacaoSocial> = {
 };
 
 
-const LINK_CARTAO = "https://pay.infinitepay.io/oscar_jose_ahumada_/VC1D-gbTsONaWdT-395,00";
+const LINK_CARTAO = "https://pay.infinitepay.io/oscar_jose_ahumada_/Ri1B-YXW5iVOpt7-800,00";
 const CHAVE_PIX = "08677876863";
 
 export default function SeuNomeProfissionalPage() {
@@ -428,17 +428,17 @@ export default function SeuNomeProfissionalPage() {
   function enviarDadosCompra(event: React.FormEvent<HTMLFormElement>) {
     event.preventDefault();
     const mensagem = [
-      "Olá, Oscar! Realizei uma compra e envio meus dados para o Mapa Numerológico Pessoal Completo + consulta online.",
+      "Olá, Oscar! Realizei uma compra e envio meus dados para o Mapa Numerológico Pessoal Completo em PDF + Previsões Mensais de 2027.",
       "Origem: Página SEU NOME PROFISSIONAL — Oscar Ahumada",
-      "Valor da oferta: R$ 395,00",
+      "Valor da oferta: R$ 800,00 (ou 10 vezes de R$ 80,00 sem juros, conforme condições do pagamento)",
       `Nome social: ${dadosCompra.nomeSocial}`,
       `Nome completo: ${dadosCompra.nomeCompleto}`,
       `Nome profissional: ${dadosCompra.nomeProfissional || "Não informado"}`,
       `Data de nascimento: ${dadosCompra.nascimento.split("-").reverse().join("/")}`,
       `WhatsApp: ${dadosCompra.whatsapp}`,
       `E-mail: ${dadosCompra.email}`,
-      `Melhores dias e horários para consulta: ${dadosCompra.melhoresHorarios}`,
-      "Solicito a conferência do pagamento e o contato para agendamento.",
+      `Observações adicionais: ${dadosCompra.melhoresHorarios || "Nenhuma"}`,
+      "Solicito a conferência do pagamento e a elaboração do meu mapa com as previsões mensais de 2027.",
     ].join("\n");
     window.open(`https://wa.me/5531972159908?text=${encodeURIComponent(mensagem)}`, "_blank", "noopener,noreferrer");
   }
@@ -502,16 +502,17 @@ export default function SeuNomeProfissionalPage() {
             <div className="mt-8 border-t border-[#eadcc5] pt-8 text-center">
               <p className="text-xs font-bold uppercase tracking-[.16em] text-[#a8792e]">Uma experiência com Oscar Ahumada</p>
               <h3 className="mt-2 font-serif text-2xl">Seu nome é apenas o começo</h3>
-              <p className="mx-auto mt-3 max-w-lg text-sm leading-6">Mapa Numerológico Pessoal Completo com consulta online individual com Oscar Ahumada.</p>
-              <p className="mt-5 text-sm">De <span className="line-through">R$ 530,00</span> por</p>
-              <p className="mt-1 font-serif text-4xl font-bold text-[#a8792e]">R$ 395,00</p>
+              <p className="mx-auto mt-3 max-w-lg text-sm leading-6">Mapa Numerológico Pessoal Completo em PDF, acompanhado das Previsões de 2027 com orientações para cada mês.</p>
+              <p className="mt-5 text-sm">Investimento</p>
+              <p className="mt-1 font-serif text-4xl font-bold text-[#a8792e]">R$ 800,00</p>
+              <p className="mt-2 text-sm font-semibold text-[#142b4a]">Ou 10 vezes de R$ 80,00 sem juros no cartão</p>
               <div className="mt-6 grid gap-3 sm:grid-cols-2">
                 <a href={LINK_CARTAO} target="_blank" rel="noopener noreferrer" className="flex min-h-14 items-center justify-center rounded-xl bg-gradient-to-r from-[#9c702b] to-[#c89b4b] px-5 py-4 text-sm font-bold uppercase tracking-wide text-white transition hover:brightness-110">Pagar com cartão</a>
                 <button type="button" onClick={() => setPixAberto((v) => !v)} aria-expanded={pixAberto} className="min-h-14 rounded-xl bg-[#142b4a] px-5 py-4 text-sm font-bold uppercase tracking-wide text-white transition hover:bg-[#23436d]">Pagar com Pix</button>
               </div>
               {pixAberto && (
                 <div className="mt-4 rounded-xl border border-[#e8d5b4] bg-[#fbf6ed] p-5 text-left text-sm leading-7">
-                  <p><strong>Valor:</strong> R$ 395,00</p>
+                  <p><strong>Valor:</strong> R$ 800,00</p>
                   <p><strong>Chave Pix (CPF):</strong> {CHAVE_PIX}</p>
                   <p><strong>Favorecido:</strong> Oscar José Ahumada</p>
                   <p><strong>Banco informado:</strong> Wise</p>
@@ -539,14 +540,14 @@ export default function SeuNomeProfissionalPage() {
                     </label>
                   ))}
                   <label className="block text-sm font-semibold text-[#142b4a]">
-                    Melhores dias e horários para consulta online
-                    <textarea required rows={3} value={dadosCompra.melhoresHorarios}
+                    Observações adicionais para seu mapa (opcional)
+                    <textarea rows={3} value={dadosCompra.melhoresHorarios}
                       onChange={(e) => setDadosCompra((atual) => ({ ...atual, melhoresHorarios: e.target.value }))}
-                      placeholder="Ex.: segunda a sexta, das 14h às 18h"
+                      placeholder="Caso queira informar alguma observação"
                       className="mt-2 w-full resize-y rounded-xl border border-[#d8c5a7] bg-white px-4 py-3 text-base font-normal text-[#142b4a] outline-none focus:border-[#b48a42] focus:ring-2 focus:ring-[#b48a42]/20" />
                   </label>
                 </div>
-                <p className="mt-3 text-xs leading-5 text-[#736b61]">Os horários são preferências e dependem de confirmação. Ao continuar, o WhatsApp será aberto com os dados preenchidos; revise e toque em enviar para concluir a comunicação.</p>
+                <p className="mt-3 text-xs leading-5 text-[#736b61]">Ao continuar, o WhatsApp será aberto com os dados preenchidos; revise e toque em enviar para concluir a comunicação.</p>
                 <button type="submit" className="mt-5 w-full rounded-xl bg-gradient-to-r from-[#9c702b] to-[#c89b4b] px-4 py-4 text-sm font-bold uppercase tracking-wide text-white transition hover:brightness-110">Confirmar compra e enviar meus dados</button>
               </form>
               <p className="mt-6 text-xs leading-5 text-[#736b61]">Entrega em até 48 horas após a confirmação do pagamento e o recebimento dos dados necessários.</p>
