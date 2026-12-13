@@ -142,7 +142,6 @@ export default function NomeProfissionalPage() {
   const [resultado, setResultado] = useState<ReturnType<
     typeof calcularNomeSocial
   > | null>(null);
-  const [mostrarOferta, setMostrarOferta] = useState(false);
   const resultadoRef = useRef<HTMLElement | null>(null);
 
   useEffect(() => {
@@ -158,25 +157,6 @@ export default function NomeProfissionalPage() {
     return () => window.clearTimeout(timer);
   }, [resultado]);
 
-  useEffect(() => {
-    if (!resultado) {
-      setMostrarOferta(false);
-      return;
-    }
-
-    setMostrarOferta(false);
-
-    const timer = window.setTimeout(() => {
-      const agora = new Date();
-
-      if (agora.getHours() < 22) {
-        setMostrarOferta(true);
-      }
-    }, 40000);
-
-    return () => window.clearTimeout(timer);
-  }, [resultado]);
-
   function revelarNome() {
     const nomeLimpo = nome.trim();
 
@@ -186,7 +166,6 @@ export default function NomeProfissionalPage() {
     }
 
     const novoResultado = calcularNomeSocial(nomeLimpo);
-    setMostrarOferta(false);
     setResultado(novoResultado);
 
     window.gtag?.("event", "diagnostico_concluido", {
@@ -432,6 +411,59 @@ https://www.oscarahumada.com.br/nomeprofissional`;
               </div>
             )}
 
+            {/* NÚMEROS FAVORÁVEIS AO SUCESSO PROFISSIONAL */}
+            <div className="mt-8 overflow-hidden rounded-[28px] border-2 border-[#c89a45] bg-gradient-to-br from-[#3b071d] to-[#641638] px-5 py-8 text-white shadow-xl sm:px-9 sm:py-10">
+              <p className="text-center text-xs font-bold uppercase tracking-[0.2em] text-[#f4d58d]">
+                Uma informação importante sobre seu resultado
+              </p>
+              <h3 className="mx-auto mt-4 max-w-3xl text-center text-2xl font-extrabold leading-tight sm:text-3xl">
+                PARA O SUCESSO PROFISSIONAL, EXISTEM 3 NÚMEROS ESPECIALMENTE FAVORÁVEIS: 1, 3 E 8
+              </h3>
+              <p className="mx-auto mt-4 max-w-3xl text-center text-sm leading-7 text-white/85 sm:text-base">
+                Na interpretação da Numerologia Latina, cada um representa uma força importante para a vida profissional.
+              </p>
+              <div className="mt-7 grid gap-4 md:grid-cols-3">
+                <div className="rounded-2xl border border-[#e7bd68]/40 bg-white/10 p-5 text-center">
+                  <span className="text-5xl font-extrabold text-[#f4d58d]">1</span>
+                  <h4 className="mt-3 text-lg font-bold">Liderança e iniciativa</h4>
+                  <p className="mt-2 text-sm leading-7 text-white/85">Favorece autonomia, pioneirismo, decisões e a coragem para abrir caminhos.</p>
+                </div>
+                <div className="rounded-2xl border border-[#e7bd68]/40 bg-white/10 p-5 text-center">
+                  <span className="text-5xl font-extrabold text-[#f4d58d]">3</span>
+                  <h4 className="mt-3 text-lg font-bold">Comunicação e reconhecimento</h4>
+                  <p className="mt-2 text-sm leading-7 text-white/85">Favorece criatividade, expressão, divulgação de talentos e visibilidade profissional.</p>
+                </div>
+                <div className="rounded-2xl border border-[#e7bd68]/40 bg-white/10 p-5 text-center">
+                  <span className="text-5xl font-extrabold text-[#f4d58d]">8</span>
+                  <h4 className="mt-3 text-lg font-bold">Realização e prosperidade</h4>
+                  <p className="mt-2 text-sm leading-7 text-white/85">Está associado a negócios, administração, autoridade e resultados materiais.</p>
+                </div>
+              </div>
+              <p className="mx-auto mt-6 max-w-3xl text-center text-sm leading-7 text-white/80">
+                Isso não significa que outros números impeçam o sucesso, nem que 1, 3 ou 8 o garantam. A combinação com o Nome Completo, o Destino e os demais números é fundamental.
+              </p>
+            </div>
+
+            {/* CHAMADA DIRETA PARA O MAPA COMPLETO */}
+            <div className="mt-8 rounded-[28px] border-2 border-[#d6ad63] bg-[#fff9f1] p-6 text-center shadow-xl sm:p-9">
+              <h3 className="mx-auto max-w-3xl text-2xl font-extrabold leading-tight text-[#3b071d] sm:text-3xl">
+                Descubra como os números do seu nome se relacionam com seu caminho profissional.
+              </h3>
+              <p className="mx-auto mt-4 max-w-2xl text-base leading-8 text-[#55434b]">
+                Conheça seu Mapa Numerológico Completo, com uma análise personalizada de suas forças, desafios e ciclos.
+              </p>
+              <p className="mt-4 text-2xl font-extrabold text-[#a87523]">R$ 800,00</p>
+              <p className="mt-2 text-base font-semibold text-[#3b071d]">Ou 10 vezes de R$ 80,00 sem juros</p>
+              <a
+                href="https://pay.infinitepay.io/oscar_jose_ahumada_/Ri1B-YXW5iVOpt7-800,00"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="mx-auto mt-5 block max-w-xl rounded-full bg-[#3b071d] px-5 py-5 text-center text-sm font-extrabold uppercase tracking-wide text-white shadow-lg transition hover:bg-[#560d2b] sm:text-base"
+              >
+                QUERO JÁ MEU MAPA NUMEROLÓGICO COMPLETO
+              </a>
+            </div>
+
             {/* OS 4 NÚMEROS */}
             <div className="mt-8 rounded-[28px] border border-[#dcc49b] bg-[#fff9f1] p-6 sm:p-8">
               <p className="text-center text-xs font-bold uppercase tracking-[0.2em] text-[#a87523]">
@@ -533,10 +565,12 @@ https://www.oscarahumada.com.br/nomeprofissional`;
 
               <div className="mt-8 flex flex-col justify-center gap-4 sm:flex-row">
                 <a
-                  href="/#servicos"
+                  href="https://pay.infinitepay.io/oscar_jose_ahumada_/Ri1B-YXW5iVOpt7-800,00"
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="rounded-full bg-[#e7bd68] px-8 py-4 text-sm font-bold text-[#3b071d] transition hover:-translate-y-1 hover:bg-[#f3d58f]"
                 >
-                  Quero uma Análise Completa
+                  QUERO JÁ MEU MAPA NUMEROLÓGICO COMPLETO
                 </a>
 
                 <button
@@ -552,77 +586,6 @@ https://www.oscarahumada.com.br/nomeprofissional`;
         )}
       </div>
     
-      {mostrarOferta && (
-        <div
-          className="fixed inset-0 z-50 flex items-center justify-center bg-[#2c0b1b]/75 px-4 py-6 backdrop-blur-sm"
-          role="dialog"
-          aria-modal="true"
-          aria-labelledby="titulo-oferta"
-        >
-          <div className="relative max-h-[92vh] w-full max-w-xl overflow-y-auto rounded-[28px] border border-[#d6ad63] bg-white p-5 shadow-2xl sm:p-8">
-            <button
-              type="button"
-              onClick={() => setMostrarOferta(false)}
-              aria-label="Fechar oferta"
-              className="absolute right-4 top-4 flex h-10 w-10 items-center justify-center rounded-full border border-slate-200 bg-white text-xl font-bold text-[#3b071d] transition hover:bg-slate-50"
-            >
-              ×
-            </button>
-
-            <div className="pr-10 text-center">
-              <p className="text-xs font-extrabold uppercase tracking-[0.2em] text-[#a87523]">
-                Super oferta para hoje
-              </p>
-              <p className="mt-2 inline-block rounded-full bg-[#fbecd0] px-4 py-2 text-sm font-bold text-[#8b5e18]">
-                TERMINA HOJE ÀS 22:00
-              </p>
-            </div>
-
-            <h2
-              id="titulo-oferta"
-              className="mx-auto mt-5 max-w-lg text-center text-2xl font-bold leading-tight text-[#3b071d] sm:text-3xl"
-            >
-              Você descobriu a vibração do seu Nome Profissional. Agora é possível aprofundar essa análise.
-            </h2>
-
-            <p className="mx-auto mt-4 max-w-lg text-center text-sm leading-7 text-[#74616a] sm:text-base">
-              Conheça seu Mapa Numerológico Pessoal Completo, com a análise do
-              Nome Social, Nome Completo, Destino, Pináculos e outras informações
-              importantes da sua Numerologia.
-            </p>
-
-            <div className="mt-6 rounded-[24px] bg-[#3b071d] p-5 text-center text-white sm:p-7">
-              <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#f4d58d]">
-                Mapa Numerológico Pessoal Completo em PDF + Previsões Mensais de 2027
-              </p>
-              <p className="mt-4 text-sm font-semibold uppercase tracking-[0.08em] text-blue-100">
-                Condição especial de hoje
-              </p>
-              <p className="mt-1 text-4xl font-extrabold text-[#f4d58d]">
-                R$ 800,00
-              </p>
-              <p className="mt-2 text-lg font-semibold text-[#f4d58d]">
-                Ou 10 vezes de R$ 80,00 sem juros
-              </p>
-              <p className="mx-auto mt-3 max-w-md text-sm leading-6 text-blue-100">
-                Receba seu Mapa Numerológico Pessoal Completo em PDF e as previsões mensais de 2027, com dicas para cada mês. Esta oferta não inclui consulta individual.
-              </p>
-              <a
-                href="https://pay.infinitepay.io/oscar_jose_ahumada_/Ri1B-YXW5iVOpt7-800,00"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="mt-5 block w-full rounded-full bg-[#e7bd68] px-6 py-4 text-sm font-extrabold uppercase tracking-[0.04em] text-[#3b071d] transition hover:-translate-y-1 hover:bg-[#f3d58f]"
-              >
-                Quero meu mapa completo + previsões de 2027
-              </a>
-            </div>
-
-            <p className="mt-4 text-center text-xs leading-5 text-[#74616a]">
-              Oferta especial disponível nesta página até às 22:00 de hoje.
-            </p>
-          </div>
-        </div>
-      )}
 
 </main>
   );
