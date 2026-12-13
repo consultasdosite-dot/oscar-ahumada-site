@@ -503,6 +503,7 @@ https://www.oscarahumada.com.br/nomeprofissional`;
                 </button>
 
                 <a
+                  onClick={() => { if (typeof window !== "undefined" && "fbq" in window) { (window as Window & { fbq?: (action: string, event: string) => void }).fbq?.("track", "Contact"); } }}
                   href="https://wa.me/5551980339532?text=Ol%C3%A1%2C%20Oscar.%20Fiz%20a%20an%C3%A1lise%20do%20Nome%20Profissional%20e%20gostaria%20de%20conversar%20com%20voc%C3%AA."
                   target="_blank"
                   rel="noopener noreferrer"
