@@ -242,6 +242,62 @@ https://www.oscarahumada.com.br/nomeprofissional`;
   return (
     <main className="min-h-screen overflow-x-hidden bg-gradient-to-b from-[#faf4f6] via-[#fbf7f2] to-[#fbf7f2] px-4 py-8 text-[#3b071d] sm:px-6 sm:py-16">
       <div className="mx-auto w-full max-w-5xl">
+        {/* APRESENTAÇÃO COMPACTA — NÚMEROS 1, 3 E 8 E FOTO ORIGINAL */}
+        <section className="mb-5 rounded-2xl border border-[#c89a45] bg-gradient-to-br from-[#3b071d] to-[#641638] p-4 text-white shadow-lg sm:p-6">
+          <div className="flex items-center gap-3 sm:gap-5">
+            <img
+              src="/images/oscar-seunome-circular.jpg"
+              alt="Oscar Ahumada, Numerólogo das Estrelas"
+              width={100}
+              height={100}
+              className="h-20 w-20 shrink-0 rounded-full border-2 border-[#c89a45] object-cover sm:h-24 sm:w-24"
+            />
+            <div>
+              <p className="text-xs font-semibold uppercase tracking-wider text-[#f4d58d]">Oscar Ahumada · Numerólogo das Estrelas</p>
+              <h2 className="mt-1 text-lg font-bold leading-snug sm:text-2xl">
+                Seu nome profissional pode favorecer seu sucesso?
+              </h2>
+              <p className="mt-1 text-sm text-white/85">Na Numerologia Latina, três números se destacam: 1, 3 e 8.</p>
+            </div>
+          </div>
+          <div className="mt-4 grid grid-cols-3 gap-2 sm:gap-3">
+            <div className="rounded-xl border border-[#e7bd68]/40 bg-white/10 p-3 text-center">
+              <p className="text-3xl font-extrabold text-[#f4d58d]">1</p>
+              <p className="mt-1 text-xs font-semibold sm:text-sm">Liderança e iniciativa</p>
+            </div>
+            <div className="rounded-xl border border-[#e7bd68]/40 bg-white/10 p-3 text-center">
+              <p className="text-3xl font-extrabold text-[#f4d58d]">3</p>
+              <p className="mt-1 text-xs font-semibold sm:text-sm">Comunicação e reconhecimento</p>
+            </div>
+            <div className="rounded-xl border border-[#e7bd68]/40 bg-white/10 p-3 text-center">
+              <p className="text-3xl font-extrabold text-[#f4d58d]">8</p>
+              <p className="mt-1 text-xs font-semibold sm:text-sm">Realização e prosperidade</p>
+            </div>
+          </div>
+          <p className="mt-3 text-center text-xs leading-relaxed text-white/75">
+            Nenhum número garante sucesso. A análise completa considera também o Nome Completo, o Destino e os demais números.
+          </p>
+        </section>
+
+        {/* COMPRA IMEDIATA — ANTES DA ANÁLISE GRATUITA */}
+        <section className="mb-5 rounded-2xl border border-[#d6ad63] bg-white px-4 py-5 text-center shadow-md sm:px-6">
+          <p className="text-base font-bold text-[#3b071d] sm:text-lg">
+            Já deseja seu Mapa Numerológico Completo?
+          </p>
+          <p className="mt-2 text-xl font-extrabold text-[#a87523]">R$ 800,00</p>
+          <p className="mt-1 text-sm font-semibold text-[#3b071d]">
+            Ou 10 vezes de R$ 80,00 sem juros
+          </p>
+          <a
+            href="https://pay.infinitepay.io/oscar_jose_ahumada_/Ri1B-YXW5iVOpt7-800,00"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="mx-auto mt-4 block max-w-xl rounded-full bg-[#e7bd68] px-5 py-4 text-center text-sm font-extrabold uppercase tracking-wide text-[#3b071d] shadow-lg transition hover:bg-[#f3d58f] sm:text-base"
+          >
+            QUERO MEU MAPA NUMEROLÓGICO COMPLETO
+          </a>
+        </section>
+
         {/* HERO */}
         <section className="w-full overflow-hidden rounded-[28px] bg-gradient-to-br from-[#3b071d] via-[#560d2b] to-[#741c42] px-5 py-6 text-white shadow-2xl sm:rounded-[36px] sm:px-10 sm:py-8 lg:px-14">
           <div className="mx-auto max-w-3xl text-center">
@@ -410,39 +466,6 @@ https://www.oscarahumada.com.br/nomeprofissional`;
                 </div>
               </div>
             )}
-
-            {/* NÚMEROS FAVORÁVEIS AO SUCESSO PROFISSIONAL */}
-            <div className="mt-8 overflow-hidden rounded-[28px] border-2 border-[#c89a45] bg-gradient-to-br from-[#3b071d] to-[#641638] px-5 py-8 text-white shadow-xl sm:px-9 sm:py-10">
-              <p className="text-center text-xs font-bold uppercase tracking-[0.2em] text-[#f4d58d]">
-                Uma informação importante sobre seu resultado
-              </p>
-              <h3 className="mx-auto mt-4 max-w-3xl text-center text-2xl font-extrabold leading-tight sm:text-3xl">
-                PARA O SUCESSO PROFISSIONAL, EXISTEM 3 NÚMEROS ESPECIALMENTE FAVORÁVEIS: 1, 3 E 8
-              </h3>
-              <p className="mx-auto mt-4 max-w-3xl text-center text-sm leading-7 text-white/85 sm:text-base">
-                Na interpretação da Numerologia Latina, cada um representa uma força importante para a vida profissional.
-              </p>
-              <div className="mt-7 grid gap-4 md:grid-cols-3">
-                <div className="rounded-2xl border border-[#e7bd68]/40 bg-white/10 p-5 text-center">
-                  <span className="text-5xl font-extrabold text-[#f4d58d]">1</span>
-                  <h4 className="mt-3 text-lg font-bold">Liderança e iniciativa</h4>
-                  <p className="mt-2 text-sm leading-7 text-white/85">Favorece autonomia, pioneirismo, decisões e a coragem para abrir caminhos.</p>
-                </div>
-                <div className="rounded-2xl border border-[#e7bd68]/40 bg-white/10 p-5 text-center">
-                  <span className="text-5xl font-extrabold text-[#f4d58d]">3</span>
-                  <h4 className="mt-3 text-lg font-bold">Comunicação e reconhecimento</h4>
-                  <p className="mt-2 text-sm leading-7 text-white/85">Favorece criatividade, expressão, divulgação de talentos e visibilidade profissional.</p>
-                </div>
-                <div className="rounded-2xl border border-[#e7bd68]/40 bg-white/10 p-5 text-center">
-                  <span className="text-5xl font-extrabold text-[#f4d58d]">8</span>
-                  <h4 className="mt-3 text-lg font-bold">Realização e prosperidade</h4>
-                  <p className="mt-2 text-sm leading-7 text-white/85">Está associado a negócios, administração, autoridade e resultados materiais.</p>
-                </div>
-              </div>
-              <p className="mx-auto mt-6 max-w-3xl text-center text-sm leading-7 text-white/80">
-                Isso não significa que outros números impeçam o sucesso, nem que 1, 3 ou 8 o garantam. A combinação com o Nome Completo, o Destino e os demais números é fundamental.
-              </p>
-            </div>
 
             {/* CHAMADA DIRETA PARA O MAPA COMPLETO */}
             <div className="mt-8 rounded-[28px] border-2 border-[#d6ad63] bg-[#fff9f1] p-6 text-center shadow-xl sm:p-9">

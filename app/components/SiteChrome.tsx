@@ -21,6 +21,8 @@ export default function SiteChrome({ children }: SiteChromeProps) {
     pathname.startsWith("/seunome/") ||
     pathname === "/seunomeprofissional" ||
     pathname.startsWith("/seunomeprofissional/") ||
+    pathname === "/nome-profissional" ||
+    pathname.startsWith("/nome-profissional/") ||
     pathname === "/desafio" ||
     pathname.startsWith("/desafio/") ||
     pathname === "/desafios" ||
